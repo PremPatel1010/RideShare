@@ -1,10 +1,11 @@
 import React from 'react'
+import Loginpage from './pages/Loginpage'
+import Signuppage from './pages/Signuppage'
 
 const App = () => {
   return (
     <div>
-      Hello World
-      <h1 className='text-3xl font-bold underline'>Hyy</h1>
+      <Signuppage />
     </div>
   )
 }
